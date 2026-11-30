@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Montlake Movement: the glowing shadow buddy jumping for joy over Union Bay -->
+  <defs>
+    <clipPath id="c"><circle cx="32" cy="32" r="30"/></clipPath>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#ffd27a"/>
+  <g clip-path="url(#c)">
+    <path d="M0 44 C14 40 22 46 34 43 C46 40 54 44 64 42 V64 H0 Z" fill="#2f7fb5"/>
+    <path d="M0 50 C16 47 26 52 40 49 C50 47 58 50 64 49 V64 H0 Z" fill="#1f5f8f"/>
+    <path d="M0 42 C8 36 14 36 20 41 Z" fill="#4f9a45"/>
+    <path d="M44 41 C52 34 58 35 64 38 V42 Z" fill="#4f9a45"/>
+  </g>
+  <g fill="none" stroke="#5ee7df" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 22 V37"/>
+    <path d="M32 26 L22 15 M32 26 L42 15"/>
+    <path d="M32 37 L24 47 M32 37 L41 46"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <path d="M32 22 V37"/>
+    <path d="M32 26 L22 15 M32 26 L42 15"/>
+    <path d="M32 37 L24 47 M32 37 L41 46"/>
+  </g>
+  <circle cx="32" cy="15" r="5.4" fill="#5ee7df"/>
+  <circle cx="32" cy="15" r="3" fill="#ffffff"/>
+  <g fill="#ffffff"><circle cx="22" cy="15" r="2.2"/><circle cx="42" cy="15" r="2.2"/><circle cx="24" cy="47" r="2.2"/><circle cx="41" cy="46" r="2.2"/></g>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="#16324f" stroke-width="2.5"/>
+</svg>
